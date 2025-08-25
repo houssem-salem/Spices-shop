@@ -1,0 +1,26 @@
+.favorite{
+    display: flex;
+    margin: 20px;
+}
+.fav{
+    margin: 10px;
+}
+.fav img{
+    width:170px;
+    border: 1px solid rgb(132, 23, 23);
+    border-radius: 10px;
+}
+.fav button{
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    left: 28px;
+    bottom: 10px;
+}
+.fav p{
+    text-align: center;
+    margin: 5px;
+    font-size: 17px;
+
+}

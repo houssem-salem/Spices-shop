@@ -1,0 +1,171 @@
+/* Explore Menu Styles */
+.explore {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+}
+
+.explore-menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  transition: transform 0.3s ease;
+}
+
+.explore-menu:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+.explore-menu img {
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.explore-menu img:hover {
+  transform: scale(1.05);
+}
+
+.explore-menu-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 40px;
+}
+
+.explore-menu h2 {
+  font-size: 2.5rem;
+  color: #8B4513;
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.explore-menu-text {
+  font-size: 1.2rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.explore-menu button {
+  background: linear-gradient(135deg, #FF8C00 0%, #FF6347 100%);
+  color: white;
+  border: none;
+  position: relative;
+  top: 115px;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+}
+
+.explore-menu button:hover {
+  background: linear-gradient(135deg, #FF6347 0%, #FF8C00 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.4);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .explore {
+    padding: 40px 20px;
+  }
+  
+  .explore-menu {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+    gap: 30px;
+  }
+  
+  .explore-menu img {
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+  }
+  
+  .explore-menu-content {
+    padding-left: 0;
+    text-align: center;
+  }
+  
+  .explore-menu h2 {
+    font-size: 2rem;
+  }
+  
+  .explore-menu-text {
+    font-size: 1.1rem;
+  }
+  
+  .explore-menu button {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .explore {
+    padding: 30px 15px;
+  }
+  
+  .explore-menu {
+    padding: 20px;
+    gap: 20px;
+  }
+  
+  .explore-menu img {
+    max-width: 300px;
+    height: 200px;
+  }
+  
+  .explore-menu h2 {
+    font-size: 1.8rem;
+  }
+  
+  .explore-menu-text {
+    font-size: 1rem;
+  }
+  
+  .explore-menu button {
+    padding: 12px 25px;
+    font-size: 1rem;
+  }
+}
+
+/* Additional spice-themed animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.explore-menu {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Smooth scrolling for the entire page */
+html {
+  scroll-behavior: smooth;
+}
